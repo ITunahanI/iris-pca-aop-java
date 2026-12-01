@@ -1,0 +1,68 @@
+Dec 01, 2026 3:06:06 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: BASLADI 2026-12-01T15:06:06.674465 | Main.main(..)
+Dec 01, 2026 3:06:06 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: BASLADI 2026-12-01T15:06:06.678140 | IrisDatasetService.loadCsv(..)
+Dec 01, 2026 3:06:06 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: TAMAMLANDI IrisDatasetService.loadCsv(..) | 1.546 ms | heap=23 MB
+Dec 01, 2026 3:06:06 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: BASLADI 2026-12-01T15:06:06.680734 | IrisDatasetService.printDatasetSummary(..)
+Dec 01, 2026 3:06:06 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: TAMAMLANDI IrisDatasetService.printDatasetSummary(..) | 1.096 ms | heap=23 MB
+Dec 01, 2026 3:06:06 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: BASLADI 2026-12-01T15:06:06.682191 | IrisDatasetService.preprocessStandardize(..)
+Dec 01, 2026 3:06:06 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: TAMAMLANDI IrisDatasetService.preprocessStandardize(..) | 0.421 ms | heap=24 MB
+Dec 01, 2026 3:06:06 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: BASLADI 2026-12-01T15:06:06.683293 | PcaService.fitTransform(..)
+Dec 01, 2026 3:06:06 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: TAMAMLANDI PcaService.fitTransform(..) | 7.791 ms | heap=25 MB
+Dec 01, 2026 3:06:06 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: BASLADI 2026-12-01T15:06:06.691741 | PcaChartExporter.saveScatterPng(..)
+Dec 01, 2026 3:06:15 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: BASLADI 2026-12-01T15:06:15.985166 | Main.main(..)
+Dec 01, 2026 3:06:15 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: BASLADI 2026-12-01T15:06:15.988743 | IrisDatasetService.loadCsv(..)
+Dec 01, 2026 3:06:15 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: TAMAMLANDI IrisDatasetService.loadCsv(..) | 1.461 ms | heap=24 MB
+Dec 01, 2026 3:06:15 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: BASLADI 2026-12-01T15:06:15.991119 | IrisDatasetService.printDatasetSummary(..)
+Dec 01, 2026 3:06:15 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: TAMAMLANDI IrisDatasetService.printDatasetSummary(..) | 1.080 ms | heap=24 MB
+Dec 01, 2026 3:06:15 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: BASLADI 2026-12-01T15:06:15.992568 | IrisDatasetService.preprocessStandardize(..)
+Dec 01, 2026 3:06:15 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: TAMAMLANDI IrisDatasetService.preprocessStandardize(..) | 0.397 ms | heap=24 MB
+Dec 01, 2026 3:06:15 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: BASLADI 2026-12-01T15:06:15.993411 | PcaService.fitTransform(..)
+Dec 01, 2026 3:06:16 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: TAMAMLANDI PcaService.fitTransform(..) | 7.385 ms | heap=25 MB
+Dec 01, 2026 3:06:16 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: BASLADI 2026-12-01T15:06:16.001434 | PcaChartExporter.saveScatterPng(..)
+Dec 01, 2026 3:06:16 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: TAMAMLANDI PcaChartExporter.saveScatterPng(..) | 451.472 ms | heap=30 MB
+Dec 01, 2026 3:06:16 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: TAMAMLANDI Main.main(..) | 469.759 ms | heap=30 MB
+Dec 01, 2026 3:12:01 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: BASLADI 2026-12-01T15:12:01.991056 | Main.main(..)
+Dec 01, 2026 3:12:01 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: BASLADI 2026-12-01T15:12:01.994754 | IrisDatasetService.loadCsv(..)
+Dec 01, 2026 3:12:01 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: TAMAMLANDI IrisDatasetService.loadCsv(..) | 1.155 ms | heap=23 MB
+Dec 01, 2026 3:12:01 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: BASLADI 2026-12-01T15:12:01.996947 | IrisDatasetService.printDatasetSummary(..)
+Dec 01, 2026 3:12:01 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: TAMAMLANDI IrisDatasetService.printDatasetSummary(..) | 0.940 ms | heap=23 MB
+Dec 01, 2026 3:12:01 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: BASLADI 2026-12-01T15:12:01.998315 | IrisDatasetService.preprocessStandardize(..)
+Dec 01, 2026 3:12:01 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: TAMAMLANDI IrisDatasetService.preprocessStandardize(..) | 0.454 ms | heap=23 MB
+Dec 01, 2026 3:12:01 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: BASLADI 2026-12-01T15:12:01.999366 | PcaService.fitTransform(..)
+Dec 01, 2026 3:12:02 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: TAMAMLANDI PcaService.fitTransform(..) | 9.078 ms | heap=24 MB
+Dec 01, 2026 3:12:02 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: BASLADI 2026-12-01T15:12:02.009188 | PcaChartExporter.saveScatterPng(..)
+Dec 01, 2026 3:12:02 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: TAMAMLANDI PcaChartExporter.saveScatterPng(..) | 590.561 ms | heap=31 MB
+Dec 01, 2026 3:12:02 PM tr.edu.kirklareli.pca.aop.PcaMonitoringAspect monitor
+INFO: TAMAMLANDI Main.main(..) | 611.121 ms | heap=31 MB
