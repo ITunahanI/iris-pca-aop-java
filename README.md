@@ -38,13 +38,7 @@ CSV dosyasında üç Iris türünün her birinden 50 olmak üzere toplam 150 gö
 ```text
 src/main/java/tr/edu/kirklareli/pca/aop/  Java kaynak kodları
 src/main/resources/iris.csv               Iris veri seti
-ODEV_RAPORU.md                             Elle yazılacak rapor için beş sayfalık taslak
-VIDEO_KONUSMA_METNI.md                     4–10 dakikalık video için konuşma metni
 ```
-
-## GitHub'a yükleme
-
-Yeni bir GitHub deposu oluştururken görünürlüğü **Public (Herkese açık)** seçin. Proje kaynak kodlarını, CSV dosyasını, README'yi ve rapor/video metinlerini depoya ekleyin. Grup üyelerinin adlarını rapora yazın ve video bağlantısını teslimden önce ekleyin. `target/`, `logs/` ve program tarafından oluşturulan grafikleri depoya eklemeniz gerekmez.
 
 ## Kullanılan kütüphaneler
 
